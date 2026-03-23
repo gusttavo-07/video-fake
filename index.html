@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Aniversário</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<!-- MÚSICA GLOBAL -->
+<button id="soundBtn">🔊</button>
+<audio id="bgMusic" loop>
+  <source src="music/katy.mpeg" type="audio/mp3">
+</audio>
+
+<div class="container">
+
+  <!-- PÁGINA 1 -->
+  <section class="page active">
+    <div class="card">
+      <div class="bunny">🐰</div>
+      <h1>Você sabe que dia é hoje?</h1>
+      <button onclick="nextPage()">Continuar</button>
+    </div>
+  </section>
+
+  <!-- PÁGINA 2 -->
+  <section class="page">
+    <div class="envelope">
+
+      <div id="seal" class="seal" onclick="openLetter()">💌</div>
+
+      <div id="letterContent" class="card hidden">
+
+        <h1 class="title">Uma notícia da alta sociedade...</h1>
+        <p id="typingText" class="bridgerton-text"></p>
+
+        <div class="side-area">
+
+          <div class="left">
+            <button onclick="toggleFoto()" id="btnFoto" class="btn-foto">
+              Exibir retrato 👁️
+            </button>
+          </div>
+
+          <div class="right">
+            <img src="imagens/lady-ia.jpeg" id="fotoCarta" class="foto-carta">
+          </div>
+
+        </div>
+
+        <div class="nav-buttons">
+          <button onclick="prevPage()">← Voltar</button>
+          <button onclick="nextPage()">Próximo →</button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PÁGINA 3 -->
+  <section class="page">
+    <div class="card">
+
+      <h1>Mensagem Especial</h1>
+
+      <p>
+Faz um mês que você comenta desse dia e eu não poderia deixar passar, eu poderia te perguntar oq tu iria querer de presente mais tu é toda fresca na hora de receber inventando alguma desculpa ou mandando a pessoa não me responder então foi a única coisa que eu pensei que seria mais de boa apesar de não ter deixado como queria por causa de problemas técnicos.
+Eu coloquei 3 fotos pra demonstrar um pouco  da pessoa que eu vou falar 
+Quem ver a primeira foto pensa logo que criança fofa parece até um anjo, aí olha pra segunda foto parece a princesa jasmine de tão bonita que tá, e na terceira foto uma garota que uma vez já fingiu cara de surpresa 🫢 no seu aniversário para que suas amigas não reparasse, se bem que a cara não negava. Mas mudando de assunto, venho por meio deste texto te parabenizar pelo seu dia agradecer por ser essa pessoa maravilhosa que você é desde quando eu te conheci, uma garota família, legal, inteligente, engraçada, amiga, bonita, chata, jogadora de Free Fire ( obs: dizendo ela), até mesmo quando começa a falar coisas que não podemos colocar no texto pq se não vai estragar.
+Tamo chegando no final do texto pq se não tu vai passar o dia todo lendo 
+Feliz aniversário Emilayne!🎂🎉
+Que Deus te abençoe sempre para que você venha realizar todos os seus sonhos e desejos.possa ter muitos anos de vida
+Quero muito agradecer essa amizade maravilhosa que tenho, apesar de você nunca me atender, sempre me abandonar 
+Te amo💖💖
+      </p>
+
+      <div class="gallery">
+        <img src="imagens/dmenor.jpeg">
+        <img src="imagens/dmaior.jpeg">
+        <img src="imagens/grupo.jpeg">
+      </div>
+
+      <p class="final">Que seu dia seja incrível!</p>
+
+      <button onclick="prevPage()">← Voltar</button>
+
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
